@@ -1,10 +1,8 @@
-# nanoLM 🧠
-
-> *“What I cannot create, I do not understand.” — Richard Feynman*
+# nanoLM 📋
 
 **nanoLM** is a repository documenting my journey building Language Models from scratch, following Andrej Karpathy's legendary **"Neural Networks: Zero to Hero"** series.
 
-The goal is to demystify deep learning by starting with the simplest possible components and iteratively building up to a full-scale GPT implementation. The current focus is on character-level language modeling using the `names.txt` dataset.
+The goal is to demystify deep learning and NLP by starting with the simplest possible components and iteratively building up to a full-scale GPT implementation. The current focus is on character-level language modeling using the `names.txt` dataset.
 
 ---
 
@@ -12,12 +10,12 @@ The goal is to demystify deep learning by starting with the simplest possible co
 
 | Model Architecture | Status | Key Concepts |
 | :--- | :---: | :--- |
-| **Bigram Language Model** | ✅ Done | Probability tables, NLL Loss, One-hot encoding, Basic PyTorch |
-| **Multi-Layer Perceptron (MLP)** | ✅ Done | Embeddings, Hidden Layers, Tanh activation, Context Window (Bengio et al. 2003) |
-| **Batch Norm & Internals** | ⏳ In Progress | Weight initialization, Batch Normalization, Diagnostic visualizations |
-| **Manual Backpropagation** | 🔮 Planned | Calculating gradients by hand, understanding the "under the hood" mechanics |
-| **Wavenet / CNN** | 🔮 Planned | Hierarchical interactions, dilated convolutions |
-| **Transformer (GPT)** | 🔮 Planned | Self-attention, Positional encodings, Scaled dot-product attention |
+| Bigram Language Model | ✅ Done | Probability tables, NLL Loss, One-hot encoding, Basic PyTorch |
+| Multi-Layer Perceptron (MLP) | ✅ Done | Embeddings, Hidden Layers, Tanh activation, Context Window (Bengio et al. 2003) |
+| Batch Norm & Internals | ⏳ In Progress | Weight initialization, Batch Normalization, Diagnostic visualizations |
+| Manual Backpropagation | 🔮 Planned | Calculating gradients by hand, understanding the "under the hood" mechanics |
+| Wavenet / CNN | 🔮 Planned | Hierarchical interactions, dilated convolutions |
+| Transformer (GPT) | 🔮 Planned | Self-attention, Positional encodings, Scaled dot-product attention |
 
 ---
 
@@ -53,7 +51,7 @@ Here is how the generated names evolved as the architecture became more complex:
 > **Taty**
 > **Ham**
 
-*(Note: While not perfect, these are significantly more "name-like" compared to the Bigram model's random character soup!)*
+*(Note: While not perfect, these are significantly more "name-like" compared to the Bigram model's random character thingy!)*
 
 ---
 
